@@ -1,0 +1,16 @@
+sector_key,sector,origin
+1,Windblown Dust,Natural
+2,Anthropogenic dust,Human activity and other
+3,Energy,Human activity and other
+4,Transport,Human activity and other
+5,Waste,Human activity and other
+6,Agriculture,Human activity and other
+7,Industry,Human activity and other
+8,Remaining Sources,Human activity and other
+9,Residential,Human activity and other
+10,Shipping,Human activity and other
+11,Other Combustion,Human activity and other
+12,Agr. Waste Burning,Human activity and other
+13,Commercial,Human activity and other
+14,Other Fires,Human activity and other
+15,Solvents,Human activity and other

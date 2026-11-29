@@ -1,0 +1,5 @@
+pollutant_code,pollutant_name,exposure_units
+pm25,Ambient PM2.5,ug/m3
+ozone,Ambient Ozone,ppb
+no2,Nitrogen Dioxide (NO2),ug/m3
+hap,Household Air Pollution,percent of population

@@ -1,0 +1,15 @@
+pollutant_code,cause,attributable_pct,not_attributable_pct
+ozone,COPD,13,87
+pm25,Ischemic heart disease,31,69
+pm25,Lung cancer,25,75
+pm25,LRI,24,76
+pm25,Diabetes,20,80
+pm25,COPD,35,65
+pm25,Neonatal outcomes,20,80
+pm25,Ischemic stroke,28,72
+hap,Diabetes,0,100
+hap,Lung cancer,0,100
+hap,COPD,0,100
+hap,Ischemic stroke,0,100
+hap,Neonatal outcomes,10,90
+hap,LRI,0,100

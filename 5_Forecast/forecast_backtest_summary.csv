@@ -1,0 +1,9 @@
+method,mean_abs_pct_error,n_forecasts,series
+linear_trend_10y,8.13,30,pm25_exposure_ugm3
+mean_last3,3.73,30,pm25_exposure_ugm3
+naive,4.48,30,pm25_exposure_ugm3
+log_trend_10y,0.87,36,population
+naive,3.48,36,population
+avg_growth_5y,27.55,36,gdp_per_capita_usd
+linear_trend_10y,21.96,36,gdp_per_capita_usd
+naive,16.68,36,gdp_per_capita_usd

@@ -1,0 +1,23 @@
+age_group_key,age_group,age_order,age_band
+1,0-27 days,1,1. Children under 10
+2,1-11 months,2,1. Children under 10
+3,1-4 years,3,1. Children under 10
+4,5-9 years,4,1. Children under 10
+5,10-14 years,5,2. Ages 10 to 49
+6,15-19 years,6,2. Ages 10 to 49
+7,20-24 years,7,2. Ages 10 to 49
+8,25-29 years,8,2. Ages 10 to 49
+9,30-34 years,9,2. Ages 10 to 49
+10,35-39 years,10,2. Ages 10 to 49
+11,40-44 years,11,2. Ages 10 to 49
+12,45-49 years,12,2. Ages 10 to 49
+13,50-54 years,13,3. Ages 50 to 64
+14,55-59 years,14,3. Ages 50 to 64
+15,60-64 years,15,3. Ages 50 to 64
+16,65-69 years,16,4. Ages 65 and over
+17,70-74 years,17,4. Ages 65 and over
+18,75-79 years,18,4. Ages 65 and over
+19,80-84 years,19,4. Ages 65 and over
+20,85-89 years,20,4. Ages 65 and over
+21,90-94 years,21,4. Ages 65 and over
+22,95+ years,22,4. Ages 65 and over

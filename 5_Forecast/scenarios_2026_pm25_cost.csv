@@ -1,0 +1,10 @@
+scenario,pm25_exposure_2026,dalys_2026,multiplier,cost_million_usd,gdp_per_capita_used
+Exposure -10% vs 2023,38.8,3075279,1,9490,3086
+Exposure -10% vs 2023,38.8,3075279,2,18979,3086
+Exposure -10% vs 2023,38.8,3075279,3,28469,3086
+Forecast (about flat),42.3,3350909,1,10340,3086
+Forecast (about flat),42.3,3350909,2,20681,3086
+Forecast (about flat),42.3,3350909,3,31021,3086
+Exposure +10% vs 2023,47.4,3758674,1,11599,3086
+Exposure +10% vs 2023,47.4,3758674,2,23197,3086
+Exposure +10% vs 2023,47.4,3758674,3,34796,3086
